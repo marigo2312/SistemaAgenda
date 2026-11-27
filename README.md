@@ -2,7 +2,7 @@
 
 Aplicación web para **gestionar contactos** con inicio de sesión y dos roles de usuario. Cada persona administra sus propios contactos, y el administrador puede ver y gestionar los de todos. Proyecto académico desarrollado con PHP, MySQL, HTML, CSS y JavaScript, pensado para correr localmente con **XAMPP**.
 
-## 📸 Capturas de pantalla
+## Capturas de pantalla
 
 | Inicio de sesión | Bienvenida (Administrador) |
 |:---:|:---:|
